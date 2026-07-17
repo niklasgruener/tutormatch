@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { AuthService } from '../../services/auth.service';
+import { ThemeService } from '../../services/theme.service';
 
 @Component({
   selector: 'app-header',
@@ -9,7 +10,10 @@ import { AuthService } from '../../services/auth.service';
 export class HeaderComponent implements OnInit {
   isCollapsed = true;
 
-  constructor(public authService: AuthService) { }
+  constructor(
+    public authService: AuthService,
+    public themeService: ThemeService
+  ) { }
 
   ngOnInit() {
   }

@@ -1,4 +1,4 @@
-<nav class="navbar navbar-expand-lg navbar-light bg-light" [class.admin-header]="isAdmin()">
+<nav class="navbar navbar-expand-lg bg-body-tertiary" [class.admin-header]="isAdmin()">
   <div class="container-fluid">
     <a class="navbar-brand m-1" [routerLink]="getLink()">
       <img ngSrc="../../../assets/logo-removed-bg.png" alt="Logo image" width="80" height="80" class="d-inline-block"
@@ -44,7 +44,17 @@
            routerLinkActive="active">My Feedback</a>
       </li>
     </ul>
-    <ul class="navbar-nav m-3">
+    <ul class="navbar-nav m-3 align-items-lg-center">
+      <li class="nav-item me-lg-2">
+        <button class="btn theme-toggle" type="button" (click)="themeService.toggleTheme()"
+          [attr.aria-pressed]="themeService.isDarkMode"
+          [attr.aria-label]="themeService.isDarkMode ? 'Switch to light theme' : 'Switch to dark theme'"
+          [title]="themeService.isDarkMode ? 'Switch to light theme' : 'Switch to dark theme'">
+          <i class="bi" [class.bi-sun-fill]="themeService.isDarkMode"
+            [class.bi-moon-stars-fill]="!themeService.isDarkMode" aria-hidden="true"></i>
+          <span class="d-lg-none ms-2">{{ themeService.isDarkMode ? 'Light theme' : 'Dark theme' }}</span>
+        </button>
+      </li>
       <a class="nav-link" *ngIf="!authService.isLoggedIn()" routerLink="/login" routerLinkActive="active">Login</a>
       <a class="nav-link logout-button" *ngIf="authService.isLoggedIn()" routerLink="/" (click)="authService.logoutUser()">Logout</a>    </ul>
   </div>

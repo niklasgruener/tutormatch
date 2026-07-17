@@ -2,6 +2,23 @@
 
 $base-color: #33709C;
 
+:root,
+[data-bs-theme="light"] {
+  --tm-page-bg: #f5f5f5;
+  --tm-surface-bg: #fff;
+  --tm-muted-surface-bg: #f0f2f7;
+  --tm-hover-bg: #efefef;
+  --tm-subtle-border: #e0e0e0;
+}
+
+[data-bs-theme="dark"] {
+  --tm-page-bg: #15191d;
+  --tm-surface-bg: #212529;
+  --tm-muted-surface-bg: #2b3035;
+  --tm-hover-bg: #343a40;
+  --tm-subtle-border: #495057;
+}
+
 .admin-header {
   border: 4px solid #d87000;
 }
@@ -28,7 +45,9 @@ $base-color: #33709C;
 }
 
 body {
-  background-color: whitesmoke;
+  background-color: var(--tm-page-bg);
+  color: var(--bs-body-color);
+  transition: background-color 0.2s ease, color 0.2s ease;
 
   h2, h3 {
     color: $base-color;
@@ -131,7 +150,7 @@ body {
   .table thead th {
     border-bottom: 2px solid #dee2e6;
     /* enhance header bottom border */
-    background-color: white;
+    background-color: var(--tm-surface-bg);
     /* Ensure the header has a solid background */
   }
 
@@ -210,7 +229,7 @@ body {
   }
 
   .popup-container {
-    background-color: white;
+    background-color: var(--tm-surface-bg);
     padding: 30px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);

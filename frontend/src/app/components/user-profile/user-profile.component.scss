@@ -40,7 +40,7 @@ $base-color: #33709C;
 }
 
 .card {
-  border-color: white;
+  border-color: var(--tm-surface-bg);
 }
 
 .form-switch .form-check-input:focus {
@@ -57,13 +57,13 @@ $base-color: #33709C;
 
 .btn-info:hover {
   opacity: 100%;
-  background-color: white;
+  background-color: var(--tm-surface-bg);
   color: $base-color;
 }
 
 .btn:active {
   opacity: 100%;
-  background-color: white;
+  background-color: var(--tm-surface-bg);
   color: $base-color;
 }
 
