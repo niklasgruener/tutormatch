@@ -13,7 +13,7 @@ table {
 }
 
 .card {
-  background: #fff;
+  background: var(--tm-surface-bg);
   transition: .5s;
   border: 0;
   border-radius: .55rem;
@@ -39,7 +39,7 @@ table {
 
 
 .chat .chat-history {
-  border-bottom: 2px solid #fff;
+  border-bottom: 2px solid var(--tm-subtle-border);
   overflow-y: auto;
   flex-grow: 1;
   max-height: calc(55vh);
@@ -70,12 +70,12 @@ table {
 }
 
 .chat .chat-history .message-data-time {
-  color: #434651;
+  color: var(--bs-secondary-color);
   padding-left: 6px
 }
 
 .chat .chat-history .message {
-  color: #444;
+  color: var(--bs-body-color);
   text-align: left;
   padding: 5px 10px;
   line-height: 22px;
@@ -94,7 +94,7 @@ table {
 }
 
 .chat .chat-history .other-message {
-  background: #F0F2F7;
+  background: var(--tm-muted-surface-bg);
 }
 
 .chat .chat-message {

@@ -21,3 +21,14 @@
     background-color: #143349;
   }
 }
+
+.theme-toggle {
+  color: var(--bs-navbar-color);
+  min-width: 2.5rem;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--bs-navbar-hover-color);
+    background-color: var(--bs-secondary-bg);
+  }
+}

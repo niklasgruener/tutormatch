@@ -3,7 +3,7 @@
 }
 
 .card {
-  background: #fff;
+  background: var(--tm-surface-bg);
   transition: .5s;
   border: 0;
   border-radius: .55rem;
@@ -29,8 +29,8 @@
 
 .card.chat-room {
   width: 100%;
-  border: 2px solid white;
-  background: white;
+  border: 2px solid var(--tm-surface-bg);
+  background: var(--tm-surface-bg);
   text-align: left;
   padding: 10px 15px;
   overflow: hidden;
@@ -39,8 +39,8 @@
 }
 
 .card.chat-room:hover {
-  background-color: #efefef;
-  border: 2px solid #efefef;
+  background-color: var(--tm-hover-bg);
+  border: 2px solid var(--tm-hover-bg);
   cursor: pointer;
 }
 
@@ -53,21 +53,21 @@
   border-radius: .55rem;
   position: relative;
   box-shadow: 0 1px 2px 0 rgb(0 0 0 / 10%);
-  background-color: white;
+  background-color: var(--tm-surface-bg);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .active-chat-room:hover {
-  background-color: #efefef;
+  background-color: var(--tm-hover-bg);
   border: 2px solid orange;
   cursor: pointer;
 }
 
 .people-list {
-  background: #F0F2F7;
-  border-right: 1px solid #e6e6e6;
+  background: var(--tm-muted-surface-bg);
+  border-right: 1px solid var(--tm-subtle-border);
   width: 25%;
   padding: 20px;
 }
@@ -79,7 +79,7 @@
 }
 
 .people-list .chat-list li.active {
-  background: #efefef
+  background: var(--tm-hover-bg)
 }
 
 .people-list .chat-list li .name {
@@ -105,7 +105,7 @@
 }
 
 .chat .chat-history {
-  border-bottom: 2px solid #fff;
+  border-bottom: 2px solid var(--tm-subtle-border);
   overflow-y: auto;
   flex-grow: 1;
   height: calc(55vh);
@@ -135,12 +135,12 @@
 }
 
 .chat .chat-history .message-data-time {
-  color: #434651;
+  color: var(--bs-secondary-color);
   padding-left: 6px
 }
 
 .chat .chat-history .message {
-  color: #444;
+  color: var(--bs-body-color);
   text-align: left;
   padding: 5px 10px;
   line-height: 22px;
@@ -159,7 +159,7 @@
 }
 
 .chat .chat-history .other-message {
-  background: #F0F2F7;
+  background: var(--tm-muted-surface-bg);
 }
 
 .chat .chat-message {
